@@ -1,7 +1,7 @@
 [
   {
     "path": "web/static/app.js",
-    "sha256": "4b7b3b1786ba4500adcb86a5a118dddef56b78b37224bbe001de907b71b84a8a",
+    "sha256": "39c1010aab3bedb4fd746d70ad36acc1ba8bdd5cad541bc9fbf9eef55d85605b",
     "parts": [
       "web__static__app.js.00.b64",
       "web__static__app.js.01.b64",
@@ -33,12 +33,12 @@
       "web__static__app.js.27.b64",
       "web__static__app.js.28.b64"
     ],
-    "size": 95085,
+    "size": 96047,
     "encoding": "base64"
   },
   {
     "path": "src/wallet_prediction.py",
-    "sha256": "f5f20da9e0746f166163a3322f5cf2434f3e96490bb5f14806c26ef4f908bf9c",
+    "sha256": "d1922cf35233a6d3eca2daddccc3e95a75c2fdd0ecf435a06a3191eebe320dbe",
     "parts": [
       "src__wallet_prediction.py.00.b64",
       "src__wallet_prediction.py.01.b64",
@@ -66,14 +66,15 @@
       "src__wallet_prediction.py.23.b64",
       "src__wallet_prediction.py.24.b64",
       "src__wallet_prediction.py.25.b64",
-      "src__wallet_prediction.py.26.b64"
+      "src__wallet_prediction.py.26.b64",
+      "src__wallet_prediction.py.27.b64"
     ],
-    "size": 90992,
+    "size": 92496,
     "encoding": "base64"
   },
   {
     "path": "src/web_server.py",
-    "sha256": "9af31331725f93fe892615191afa64f176006bc09a4cb01a02e0e5ed20231610",
+    "sha256": "aced600b909c8731a2fcc41b96eedde8bbb4c804d11f8fb430f083d3c06fc8e9",
     "parts": [
       "src__web_server.py.00.b64",
       "src__web_server.py.01.b64",
@@ -113,14 +114,15 @@
       "src__web_server.py.35.b64",
       "src__web_server.py.36.b64",
       "src__web_server.py.37.b64",
-      "src__web_server.py.38.b64"
+      "src__web_server.py.38.b64",
+      "src__web_server.py.39.b64"
     ],
-    "size": 131003,
+    "size": 131922,
     "encoding": "base64"
   },
   {
     "path": "web/templates/index.html",
-    "sha256": "e3b9d3e8fd8676b429b3770753c48f23894cc693747997f4342ec0cf8a5d4f9d",
+    "sha256": "3ea518a43bcd944e7c652fcbc7d21ad79e3d8f9ce558b9aeef3f8b84adba6147",
     "parts": [
       "web__templates__index.html.00.b64",
       "web__templates__index.html.01.b64",
@@ -133,9 +135,10 @@
       "web__templates__index.html.08.b64",
       "web__templates__index.html.09.b64",
       "web__templates__index.html.10.b64",
-      "web__templates__index.html.11.b64"
+      "web__templates__index.html.11.b64",
+      "web__templates__index.html.12.b64"
     ],
-    "size": 39922,
+    "size": 41486,
     "encoding": "base64"
   },
   {
