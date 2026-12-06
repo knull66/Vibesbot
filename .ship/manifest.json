@@ -1,7 +1,7 @@
 [
   {
     "path": "web/static/app.js",
-    "sha256": "39c1010aab3bedb4fd746d70ad36acc1ba8bdd5cad541bc9fbf9eef55d85605b",
+    "sha256": "644c50ec63716ebf5459092cde4c6a79bc3f030df8cc5144a8ba2915b24218ea",
     "parts": [
       "web__static__app.js.00.b64",
       "web__static__app.js.01.b64",
@@ -33,12 +33,12 @@
       "web__static__app.js.27.b64",
       "web__static__app.js.28.b64"
     ],
-    "size": 96047,
+    "size": 96042,
     "encoding": "base64"
   },
   {
     "path": "src/wallet_prediction.py",
-    "sha256": "d1922cf35233a6d3eca2daddccc3e95a75c2fdd0ecf435a06a3191eebe320dbe",
+    "sha256": "e784743398906c9f1542c439ab5fbfb071235202e303b07bd1ebc05b944b3d80",
     "parts": [
       "src__wallet_prediction.py.00.b64",
       "src__wallet_prediction.py.01.b64",
@@ -69,7 +69,7 @@
       "src__wallet_prediction.py.26.b64",
       "src__wallet_prediction.py.27.b64"
     ],
-    "size": 92496,
+    "size": 93391,
     "encoding": "base64"
   },
   {
@@ -122,7 +122,7 @@
   },
   {
     "path": "web/templates/index.html",
-    "sha256": "3ea518a43bcd944e7c652fcbc7d21ad79e3d8f9ce558b9aeef3f8b84adba6147",
+    "sha256": "a3be6a5b99a1e39a71cffa800b7532ea7f86037ebe5a49f7b9824c29d6f66358",
     "parts": [
       "web__templates__index.html.00.b64",
       "web__templates__index.html.01.b64",
@@ -138,7 +138,7 @@
       "web__templates__index.html.11.b64",
       "web__templates__index.html.12.b64"
     ],
-    "size": 41486,
+    "size": 41493,
     "encoding": "base64"
   },
   {
